@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: NEXT! for WoW-Pro Guides
+## Category: Quests
+## Notes: Select targets from WoW-Pro Guides with NEXT!.
+## Notes-deDE: Mit NEXT! Ziele aus WoW-Pro Guides auswählen.
+## Author: jackNine
+## Version: @project-version@
+## X-AddonGazette: 1
+## Dependencies: QuestTargets, NextConnect
+## OptionalDeps: WoWPro, WoWPro_Leveling
+
+#@non-debug@
+# GazetteProvider.lua
+#@end-non-debug@
+Guide.lua
+Adapter.lua
+Plugin.lua
