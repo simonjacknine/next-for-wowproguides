@@ -4,5 +4,5 @@
 
 ### Important
 
-- Per provare questo plugin in WoW Forever, installalo insieme a **NEXT! 2.0** e **NEXT! Connect**.
+- Installa **NEXT! 2.0** e **NEXT! Connect** insieme a questo plugin. (WoW Forever, Classic Era, TBC Anniversary, Mists Classic)
 - Attiva **WoW-Pro Guides** per selezionare i bersagli della fase attuale della guida.

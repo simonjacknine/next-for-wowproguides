@@ -4,5 +4,5 @@
 
 ### Important
 
-- 若要在 WoW Forever 中試用此插件，請一併安裝 **NEXT! 2.0** 和 **NEXT! Connect**。
+- 請一併安裝 **NEXT! 2.0**、**NEXT! Connect** 和此插件。 (WoW Forever, Classic Era, TBC Anniversary, Mists Classic)
 - 啟用 **WoW-Pro Guides** 後，即可選取指南目前步驟中的目標。

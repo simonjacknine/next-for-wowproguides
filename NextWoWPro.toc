@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 16001, 11509, 20506, 50504
 ## Title: NEXT! for WoW-Pro Guides
 ## Category: Quests
 ## Notes: Select targets from WoW-Pro Guides with NEXT!.

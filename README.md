@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/simonjacknine/next/issues/156"><img src="https://img.shields.io/badge/Next%21_2.0-alpha-2563eb?logo=github" height="20" alt="Next! 2.0 alpha"></a>
-  <a href="#installation"><img src="https://img.shields.io/badge/WoW-Forever-965b13" height="20" alt="Forever"></a>
+  <a href="#installation"><img src="https://img.shields.io/badge/WoW-4%20clients-965b13" height="20" alt="WoW Forever, Classic Era, TBC Anniversary, Mists Classic"></a>
   <a href="https://github.com/simonjacknine/next-connect"><img src="https://img.shields.io/badge/Connect_API-v1-17756a" height="20" alt="Connect API version 1"></a>
   <a href="https://github.com/simonjacknine/addongazette"><img src="https://simonjacknine.github.io/addongazette/addons/badge.svg" height="20" alt="Addon Gazette supported"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/simonjacknine/next-for-wowproguides?color=64748b" height="20" alt="MIT license"></a>
@@ -29,7 +29,9 @@
 
 ## Installation
 
-Use the **Next! 2.0.0-alpha.3** test set. Close WoW and back up your addon folders and SavedVariables first.
+**Preview clients** · WoW Forever, Classic Era, TBC Anniversary, Mists Classic. Install the matching host version for your client.
+
+Use the **Next! 2.0.0-alpha.13** test set. Close WoW and back up your addon folders and SavedVariables first.
 
 | Install | Purpose |
 | --- | --- |

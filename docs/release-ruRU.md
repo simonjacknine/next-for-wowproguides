@@ -4,5 +4,5 @@
 
 ### Important
 
-- Чтобы опробовать этот плагин в WoW Forever, установите вместе с ним **NEXT! 2.0** и **NEXT! Connect**.
+- Вместе с этим плагином установите **NEXT! 2.0** и **NEXT! Connect**. (WoW Forever, Classic Era, TBC Anniversary, Mists Classic)
 - Включите **WoW-Pro Guides**, чтобы выбирать цели текущего шага руководства.

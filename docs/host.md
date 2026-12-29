@@ -1,6 +1,10 @@
 # WoW-Pro Leveling targets
 
-Enable **WoW-Pro Leveling** and install **QuestieDB**. `NextWoWPro` supplies one source, `guide:wowpro`, for both `WoWPro` and `WoWPro_Leveling`. Connect limits this alpha to WoW Forever (interface **16001**).
+Enable **WoW-Pro Leveling** and install **QuestieDB**. `NextWoWPro` supplies one source, `guide:wowpro`, for both `WoWPro` and `WoWPro_Leveling`.
+
+**Client preview** · WoW Forever, Classic Era, TBC Anniversary, Mists Classic. The [manifest](../tools/product.json) pins the tested interface numbers. Verify the host in game before release.
+
+[WoW-Pro Leveling](https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/2026.12.10.A/WoWPro_Leveling/WoWPro_Leveling.toc) also ships for Retail. The plugin needs QuestieDB to match and localize NPCs. Core disables this provider on Retail.
 
 ## Host version checked
 
